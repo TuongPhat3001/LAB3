@@ -1,0 +1,19 @@
+{
+    "name": "admin/final",
+    "type": "project",
+    "require-dev": {
+        "phpunit/phpunit": "^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Admin\\Final\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "hoangphu11099",
+            "email": "hoangphu11099@gmail.com"
+        }
+    ],
+    "require": {}
+}
